@@ -1,4 +1,4 @@
-# Getting the Installer
+# Installation
 In order to use the WPILib suite of tools, including the provided WPILib VSCode editor, you will need to install
 the latest WPILib release. Installation is fairly trivial, and the documentation on the process is well written.
 
