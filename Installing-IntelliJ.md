@@ -1,4 +1,4 @@
-# Installing IntelliJ
+# Installation
 We use the IntelliJ IDEA editor and toolsuite to make all normal code changes, so we strongly encourage everyone who
 wants to view, edit, and/or contribute to code to use the same IDE.
 
