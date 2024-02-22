@@ -31,3 +31,8 @@ The "Lightning ⚡" tab (tooltip "Power & CAN") in the DriverStation software di
 The "CANivores" tab in Phoenix Tuner X lists all detected/active CANivores on the robot - selecting an individual CANivore will show a tab that displays diagnostics/statistics for the selected CANivore CAN bus. 
 
 These statistics can also be retrieved in code through the `phoenix6` `CANBus` class, at `com.ctre.phoenix6.CANBus.getStatus(String canbus)`. **Note that "This function returns a new object every call. As a result, we recommend that this is NOT called inside a tight loop."**
+
+## Sources
+1. [CAN 2.0(b) specification](https://github.com/TechnoTitans/TitanWare2024/files/14377831/can20.pdf), pg. 25-28.
+2. [CAN-FD specification](https://github.com/TechnoTitans/TitanWare2024/files/14377825/can_fd_spec.pdf), pg. 25-27.
+3. [DriverStation Power & CAN Tab](https://docs.wpilib.org/en/stable/docs/software/driverstation/driver-station.html#can-power-tab)
